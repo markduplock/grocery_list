@@ -20,7 +20,7 @@ def show_help():
 
 
 def clear_list(items):
-    if len(items) == 0:
+    if not items:
         print("The list is empty")
     else:
         items.clear()
@@ -28,7 +28,7 @@ def clear_list(items):
 
 
 def print_list(items):
-    if len(items) == 0:
+    if not items:
         print("The list is empty")
     else:
         print("Your Grocery List:")
@@ -38,7 +38,7 @@ def print_list(items):
 
 def delete_item(items):
 
-    if len(items) == 0:
+    if not items:
         print("The list is empty")
         return
 
